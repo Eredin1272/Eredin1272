@@ -1,45 +1,19 @@
-# Привет, я Eredin  👋
+# Hey, I'm Eredin.
 
-## Информация обо мне
+Computer Science Student · Backend Development
 
-Меня зовут **Егор**. Я студент третьего курса USM, учусь на факультете Математики и Информатики.
+I'm a Computer Science student at Moldova State University,
+focused on Java, backend development and cloud technologies.
 
----
-## Области интересов
+Currently exploring Spring Boot, software architecture and AWS.
 
-- 💻 Программирование
-- 🕹️ Видеоигры
-- 📝 Творчество
+## Tech stack
 
-## Языки программирования
+[![My Skills](https://skillicons.dev/icons?i=java,spring,postgres,docker,aws,git)](https://skillicons.dev)
 
-### Базовые знания :
+## Interests
 
-- HTML, CSS
-- Java
-- Python
-- JavaScript
-- SQL
-
-### Изучаю :
-
-- Spring Framework
-
-🚀 Сейчас учусь и накапливаю опыт
-
-🎮 Увлекаюсь играми и хочу поделиться своим профилем в Steam: 
-
-[https://steamcommunity.com/](https://steamcommunity.com/profiles/76561199088568416/)
-
----
-
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnZvMzF3ZDNuMG9yeTkwZHR3MWIybXJrM3dxenQzZ2RzY2lwbmkxMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TIcqppfavXjhqxhUVV/giphy.gif">
-
----
-## Связь со мной:
-
-- Email: britcovegor@gmail.com
----
-
-
- *" Строить великие планы легче, чем воплощать их в жизнь."*
+- Backend Engineering
+- REST API Development
+- Database Design
+- Cloud Computing
