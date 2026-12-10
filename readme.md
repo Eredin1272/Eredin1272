@@ -14,21 +14,12 @@ focused on Java, backend development and cloud technologies.
 ## Currently exploring
 
 - Spring Boot & Spring Security
-- Software Architecture
 - Cloud Infrastructure
 - CI/CD & DevOps
 
 ## Interests
 
 Backend Engineering · REST APIs · Database Design · Cloud Computing
-
-## Featured projects
-
-| Project | Technologies |
-|---------|-------------|
-| Library Management System | Java, Spring Boot, PostgreSQL |
-| Time Capsule | AWS, Cloud Computing |
-| Game Catalog | PostgreSQL, SQL |
 
 ---
 
