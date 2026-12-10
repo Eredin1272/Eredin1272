@@ -5,22 +5,15 @@ Computer Science Student · Backend Development
 I'm a Computer Science student at Moldova State University,
 focused on Java, backend development and cloud technologies.
 
-> Building things. Breaking things. Learning things.
+Currently exploring Spring Boot, software architecture and AWS.
 
 ## Tech stack
 
 [![My Skills](https://skillicons.dev/icons?i=java,spring,postgres,docker,aws,git)](https://skillicons.dev)
 
-## Currently exploring
-
-- Spring Boot & Spring Security
-- Cloud Infrastructure
-- CI/CD & DevOps
-
 ## Interests
 
-Backend Engineering · REST APIs · Database Design · Cloud Computing
-
----
-
-Chisinau, Moldova
+- Backend Engineering
+- REST API Development
+- Database Design
+- Cloud Computing
